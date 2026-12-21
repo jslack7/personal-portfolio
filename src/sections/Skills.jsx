@@ -15,38 +15,74 @@ import {
 
 const skillGroups = [
     {
+        title: "Programming Languages",
+        description: "Languages used across my application development projects.",
+        icon: Braces,
+        skills: [
+            { name: "JavaScript", icon: Braces },
+            { name: "Python", icon: Terminal },
+            { name: "Java", icon: Code2 },
+            { name: "SQL", icon: Database },
+        ],
+    },
+    {
         title: "Front-End Development",
-        description: "Building responsive and engaging user interfaces.",
+        description: "Building responsive, accessible user interfaces.",
         icon: LayoutTemplate,
         skills: [
             { name: "HTML", icon: Code2 },
             { name: "CSS", icon: Palette },
-            { name: "JavaScript", icon: Braces },
             { name: "React", icon: Layers },
             { name: "Responsive Design", icon: Globe },
+            { name: "Accessibility", icon: LayoutTemplate },
         ],
     },
     {
         title: "Back-End Development",
-        description: "Working with application logic, data, and databases.",
+        description: "Application logic and server-side development.",
         icon: Server,
         skills: [
-            { name: "Python", icon: Terminal },
             { name: "Django", icon: Server },
-            { name: "SQL", icon: Database },
-            { name: "Supabase", icon: Database },
+            { name: "Spring Boot", icon: Server },
+            { name: "REST APIs", icon: Globe },
+            { name: "CRUD Operations", icon: Code2 },
         ],
     },
     {
-        title: "Tools & Concepts",
-        description: "The tools and practices that support my development workflow.",
+        title: "Databases & Services",
+        description: "Relational data, application services, and persistence.",
+        icon: Database,
+        skills: [
+            { name: "PostgreSQL", icon: Database },
+            { name: "SQLite", icon: Database },
+            { name: "Supabase", icon: Database },
+            { name: "Relational Databases", icon: Layers },
+        ],
+    },
+    {
+        title: "Development Tools",
+        description: "Tools supporting collaboration, builds, and deployment.",
         icon: Wrench,
         skills: [
             { name: "Git", icon: GitBranch },
             { name: "GitHub", icon: Code2 },
             { name: "VS Code", icon: Code2 },
-            { name: "REST APIs", icon: Globe },
             { name: "Vite", icon: Layers },
+            { name: "Vercel", icon: Globe },
+            { name: "Node.js Development Tooling", icon: Terminal },
+        ],
+    },
+    {
+        title: "Engineering Practices",
+        description: "Practices that support reliable, maintainable software.",
+        icon: Code2,
+        skills: [
+            { name: "Object-Oriented Programming", icon: Braces },
+            { name: "Unit Testing", icon: Code2 },
+            { name: "Debugging", icon: Wrench },
+            { name: "Pull Requests", icon: GitBranch },
+            { name: "Technical Documentation", icon: LayoutTemplate },
+            { name: "AI-Assisted Development & Verification", icon: Code2 },
         ],
     },
 ];

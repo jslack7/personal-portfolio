@@ -1,0 +1,134 @@
+.case-study-page {
+    padding-top: 7rem;
+    padding-bottom: 5rem;
+    min-height: 70vh;
+}
+
+.case-study-back,
+.project-case-study-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.project-case-study-link {
+    margin-bottom: 1rem;
+    align-self: flex-start;
+}
+
+.case-study-header {
+    margin: 2rem 0;
+    max-width: 850px;
+}
+
+.case-study-header h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.case-study-header > p {
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.case-study-grid,
+.case-study-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.case-study-panel,
+.case-study-image {
+    border: 1px solid rgba(96, 125, 98, 0.4);
+    border-radius: 1rem;
+    padding: 1.5rem;
+}
+
+.case-study-panel h2,
+.case-study-gallery h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.case-study-panel p,
+.case-study-panel li {
+    line-height: 1.7;
+}
+
+.case-study-panel ul {
+    padding-left: 1.25rem;
+}
+
+.case-study-panel li + li {
+    margin-top: 0.65rem;
+}
+
+.case-study-gallery {
+    margin-bottom: 2rem;
+}
+
+.case-study-image {
+    margin: 0;
+    overflow: hidden;
+}
+
+.case-study-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+.case-study-image figcaption {
+    margin-top: 0.75rem;
+}
+
+.case-study-privacy {
+    margin: 2rem 0;
+    line-height: 1.7;
+}
+
+.case-study-back:focus-visible,
+.project-case-study-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 5px;
+}
+
+@media (max-width: 700px) {
+    .case-study-grid,
+    .case-study-gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .case-study-panel,
+    .case-study-image {
+        padding: 1.25rem;
+    }
+}
+
+.project-preview {
+    display: block;
+    overflow: hidden;
+    border: 1px solid rgba(96, 125, 98, 0.25);
+    border-radius: 0.75rem;
+    margin: 0.75rem 0 1rem;
+}
+
+.project-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.project-preview:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}

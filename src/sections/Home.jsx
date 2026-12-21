@@ -17,24 +17,23 @@ export default function Home() {
                 </h1>
 
                 <p className="hero-subtitle">
-                    Full-Stack Developer &amp; Creative Problem Solver
+                    Full-Stack Software Developer &amp; Creative Problem Solver
                 </p>
 
                 <p className="hero-description">
-                    I combine creativity and technology to build thoughtful,
-                    engaging digital experiences. I enjoy transforming ideas
-                    into functional applications that make everyday life a
-                    little easier.
+                    I combine software development, business experience,
+                    and creative thinking to build thoughtful applications
+                    with React, Python, Django, and relational databases.
                 </p>
 
                 <div className="hero-actions">
-                    <a className="button button-primary" href="#about">
-                        Get to Know Me
+                    <a className="button button-primary" href="#projects">
+                        Explore My Projects
                         <ArrowRight size={18} aria-hidden="true" />
                     </a>
 
-                    <a className="button button-secondary" href="#about">
-                        Learn More
+                    <a className="button button-secondary" href="#resume">
+                        View My Resume
                         <ArrowDown size={18} aria-hidden="true" />
                     </a>
                 </div>

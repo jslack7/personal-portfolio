@@ -36,22 +36,22 @@ export default function About() {
             </h2>
 
             <p>
-              I'm Jessika, an aspiring full-stack developer with a
-              passion for bringing creative ideas to life through code.
+              I'm Jessika, an early-career full-stack software developer
+              and MBA graduate with a passion for bringing creative
+              ideas to life through code.
             </p>
 
             <p>
-              As a student at Base Camp Coding Academy, I'm developing
-              my skills in building thoughtful, functional applications
-              while exploring the connection between technology,
-              creativity, and design.
+              As a software developer trainee at Base Camp, I'm building
+              practical experience with React, JavaScript, Python,
+              Django, and relational databases.
             </p>
 
             <p>
-              I enjoy creating digital experiences that are approachable,
-              purposeful, and visually engaging. Whether I'm solving
-              a coding challenge or designing a new application,
-              I love learning something new along the way.
+              My background in financial operations, human resources,
+              and administration informs my approach to software
+              development. I value accessibility, data integrity,
+              testing, and thoughtful user experiences.
             </p>
 
             <div className="about-highlights">
