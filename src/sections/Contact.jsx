@@ -12,8 +12,8 @@ import {
 const contactLinks = [
     {
         label: "Email",
-        display: "jslack7@gmail.com",
-        href: "mailto:jslack7@gmail.com",
+        display: "jessika.slack@icloud.com",
+        href: "mailto:jessika.slack@icloud.com",
         icon: Mail,
         external: false
     },

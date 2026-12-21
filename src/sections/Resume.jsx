@@ -11,19 +11,19 @@ const highlights = [
         icon: GraduationCap,
         title: "Software Development Education",
         description:
-            "Building practical full-stack development skills through Base Camp Coding Academy.",
+            "Software development training at Base Camp, complemented by an MBA in Human Resources Leadership.",
     },
     {
         icon: BriefcaseBusiness,
         title: "Professional Experience",
         description:
-            "Bringing experience in administrative operations, financial services, problem-solving, and collaborative environments.",
+            "Professional experience in financial operations, human resources, compliance, process improvement, and team leadership.",
     },
     {
         icon: FileText,
         title: "Technical Growth",
         description:
-            "Applying JavaScript, React, Python, Django, SQL, and other technologies through hands-on projects.",
+            "Building applications with React, Python, Django, PostgreSQL, and Supabase, supported by testing and technical documentation.",
     },
 ];
 
@@ -43,21 +43,21 @@ export default function Resume() {
                     </h2>
 
                     <p className="resume-intro">
-                        My journey into software development combines technical
-                        education with professional experience in operations,
-                        communication, and problem-solving.
+                        My journey into software development combines full-stack
+                        technical training with professional experience in
+                        financial operations, human resources, and leadership.
                     </p>
 
                     <p className="resume-intro">
-                        I enjoy bringing those experiences together to build
-                        thoughtful, functional applications that make everyday
-                        tasks easier.
+                        My projects emphasize thoughtful user experiences,
+                        maintainable code, data integrity, and software
+                        validation.
                     </p>
 
                     <a
                         className="resume-download"
-                        href="/documents/Jessika_Slack_Resume.pdf"
-                        download="Jessika_Slack_Resume.pdf"
+                        href={`${import.meta.env.BASE_URL}Jessika_Slack_Software_Developer_Resume.pdf`}
+                        download="Jessika_Slack_Software_Developer_Resume.pdf"
                     >
                         <ArrowDownToLine size={19} aria-hidden="true" />
                         Download My Resume

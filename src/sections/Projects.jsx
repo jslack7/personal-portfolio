@@ -1,3 +1,4 @@
+import { caseStudies } from "../data/caseStudies";
 
 import { useState } from "react";
 import {
@@ -11,6 +12,101 @@ import {
 } from "lucide-react";
 
 const projects = [
+    {
+        id: "peaceful-planner",
+        title: "My Peaceful Planner",
+        category: "Personal Full-Stack Application",
+        status: "Private Project",
+        icon: Flower2,
+        description:
+            "A customizable planning application designed to make task management, routines, and everyday organization more approachable.",
+        technologies: ["React", "Vite", "Supabase", "CSS", "PWA"],
+        highlights: [
+            "Developed task management, calendar, reminder, and personalization features.",
+            "Designed responsive interfaces with accessibility preferences.",
+            "Validated feature behavior through manual acceptance testing.",
+            "Private repository. Technical walkthrough available upon request.",
+        ],
+        github: null,
+        demo: null,
+    },
+    {
+        id: "rooted-in-faith",
+        title: "Rooted in Faith",
+        category: "Privacy-Focused Full-Stack Application",
+        status: "In Development",
+        icon: BookOpen,
+        description:
+            "A private Scripture study application built around secure access, personalized research, and privacy-conscious software design.",
+        technologies: ["React", "Supabase", "Vite", "MFA"],
+        highlights: [
+            "Implemented authentication, multi-factor authentication, and protected routes.",
+            "Developed Scripture reader and navigation functionality.",
+            "Scripture reader and navigation milestone passed 323 automated tests.",
+            "Completed 37 manual acceptance checks for that milestone.",
+            "Private repository. Technical walkthrough available upon request.",
+        ],
+        github: null,
+        demo: null,
+    },
+    {
+        id: "roompulse",
+        title: "RoomPulse",
+        category: "Collaborative Full-Stack Application",
+        status: "Team Project",
+        icon: BarChart3,
+        description:
+            "A real-time polling and survey application designed to connect organizers and participants through interactive presentations.",
+        technologies: ["React", "JavaScript", "Supabase", "Vite", "Git"],
+        highlights: [
+            "Collaborated with a teammate on application architecture.",
+            "Established shared components and Git feature branches.",
+            "Contributed to organizer and participant experiences.",
+            "Repository and demonstration links subject to team approval.",
+        ],
+        github: null,
+        demo: null,
+    },
+    {
+        id: "scripture-companion",
+        title: "Rooted in Faith — Scripture Companion",
+        category: "Python Automation & Document Engineering",
+        status: "Validated Release",
+        icon: BookOpen,
+        description:
+            "A navigable digital Scripture companion generated through Python-based document assembly and validation workflows.",
+        technologies: ["Python", "ReportLab", "PDF Validation"],
+        highlights: [
+            "Developed a document generation pipeline with internal navigation.",
+            "Implemented Scripture data integrity and layout validation checks.",
+            "Completed 40 manual Goodnotes acceptance checks.",
+            "Maintained release validation documentation.",
+            "Private repository and distribution.",
+        ],
+        github: null,
+        demo: null,
+    },
+    {
+        id: "library-checkout",
+        title: "Library Checkout",
+        category: "Back-End Development",
+        status: "Completed Coursework",
+        icon: Code2,
+        description:
+            "A Django library management application for managing books, members, availability, and checkout operations.",
+        technologies: ["Python", "Django", "SQL", "HTML"],
+        highlights: [
+            "Developed relational book and member models.",
+            "Implemented Django views, templates, and forms.",
+            "Tested availability rules and duplicate checkout handling.",
+            "Completed as part of Base Camp coursework.",
+        ],
+        github: null,
+        demo: null,
+    },
+];
+
+const additionalProjects = [
     {
         id: "minefinder",
         title: "MineFinder",
@@ -35,49 +131,15 @@ const projects = [
         status: "Completed",
         icon: BookOpen,
         description:
-            "A creative website exploring the life and artwork of Frida Kahlo, built using foundational front-end technologies.",
+            "A creative website exploring the life and artwork of Frida Kahlo using foundational front-end technologies.",
         technologies: ["HTML", "CSS"],
         highlights: [
             "Structured page content using semantic HTML.",
             "Created a cohesive visual design using CSS.",
-            "Practiced page layout and front-end development fundamentals.",
+            "Practiced responsive page layout and front-end fundamentals.",
         ],
         github: "https://github.com/jslack7/GOAT-project",
         demo: "https://jslack7.github.io/GOAT-project/",
-    },
-    {
-        id: "roompulse",
-        title: "RoomPulse",
-        category: "Full-Stack Application",
-        status: "Team Project",
-        icon: BarChart3,
-        description:
-            "A real-time polling and survey application that allows organizers to create presentations and participants to respond interactively.",
-        technologies: ["React", "JavaScript", "Supabase", "Vite"],
-        highlights: [
-            "Collaborated on a React application with a teammate.",
-            "Built organizer-facing functionality for managing presentations and questions.",
-            "Integrated Supabase for application data and live participation.",
-        ],
-        github: "https://github.com/jslack7/roompulse",
-        demo: "https://roompulse-live.vercel.app/",
-    },
-    {
-        id: "peaceful-planner",
-        title: "My Peaceful Planner",
-        category: "Personal Full-Stack Project",
-        status: "In Development",
-        icon: Flower2,
-        description:
-            "A customizable digital planner designed to make organizing tasks, schedules, routines, and personal goals feel more manageable.",
-        technologies: ["React", "Vite", "Supabase", "CSS"],
-        highlights: [
-            "Designed a responsive, botanical-inspired interface.",
-            "Developed task management, planning, and personalization features.",
-            "Implemented cloud synchronization and accessibility-focused settings.",
-        ],
-        github: null,
-        demo: null,
     },
 ];
 
@@ -106,6 +168,21 @@ function ProjectCard({ project }) {
                 </span>
             </div>
 
+            {caseStudies[project.id]?.images?.[0] && (
+                <a
+                    className="project-preview"
+                    href={`#case-study/${project.id}`}
+                    aria-label={`View ${project.title} case study`}
+                >
+                    <img
+                        src={caseStudies[project.id].images[0].src}
+                        alt={caseStudies[project.id].images[0].alt}
+                        loading="lazy"
+                        decoding="async"
+                    />
+                </a>
+            )}
+
             <p className="project-category">
                 {project.category}
             </p>
@@ -124,6 +201,16 @@ function ProjectCard({ project }) {
                     <li key={technology}>{technology}</li>
                 ))}
             </ul>
+
+            {Object.hasOwn(caseStudies, project.id) && (
+                <a
+                    className="project-case-study-link"
+                    href={`#case-study/${project.id}`}
+                >
+                    Read Case Study
+                    <ArrowUpRight size={16} aria-hidden="true" />
+                </a>
+            )}
 
             <div className="project-card-bottom">
                 <button
@@ -234,10 +321,18 @@ export default function Projects() {
                     ))}
                 </div>
 
-                <p className="projects-footer-note">
-                    More projects and updates are on the way as I continue learning,
-                    building, and refining my work.
-                </p>
+                <div className="projects-heading" style={{ marginTop: "3rem" }}>
+                    <h2>Additional <em>Projects</em></h2>
+                </div>
+
+                <div className="projects-grid">
+                    {additionalProjects.map((project) => (
+                        <ProjectCard
+                            key={project.id}
+                            project={project}
+                        />
+                    ))}
+                </div>
             </div>
         </section>
     );
